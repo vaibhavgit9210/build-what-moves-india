@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-23T13:36:22Z",
+ "checkedAt": "2026-11-30T14:21:10Z",
  "urlsChecked": 517,
  "badLinks": [
   {
@@ -27,21 +27,9 @@
    "note": "URLError"
   },
   {
-   "id": "nid-dat",
-   "kind": "resource",
-   "url": "https://www.nid.edu",
-   "note": "URLError"
-  },
-  {
    "id": "nift-entrance",
    "kind": "resource",
    "url": "https://www.nta.ac.in",
-   "note": "URLError"
-  },
-  {
-   "id": "icar-aieea-pg",
-   "kind": "resource",
-   "url": "https://icar.org.in",
    "note": "URLError"
   },
   {
@@ -58,6 +46,12 @@
   },
   {
    "id": "ap-eapcet",
+   "kind": "official",
+   "url": "https://cets.apsche.ap.gov.in",
+   "note": "URLError"
+  },
+  {
+   "id": "ap-eapcet",
    "kind": "resource",
    "url": "https://apsche.ap.gov.in",
    "note": "URLError"
@@ -69,9 +63,69 @@
    "note": "URLError"
   },
   {
+   "id": "upsc-cse",
+   "kind": "resource",
+   "url": "https://upsconline.gov.in",
+   "note": "URLError"
+  },
+  {
+   "id": "upsc-cse",
+   "kind": "application",
+   "url": "https://upsconline.gov.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "upsc-ese",
+   "kind": "resource",
+   "url": "https://upsconline.gov.in",
+   "note": "URLError"
+  },
+  {
+   "id": "upsc-ese",
+   "kind": "application",
+   "url": "https://upsconline.gov.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "upsc-cds",
+   "kind": "resource",
+   "url": "https://upsconline.gov.in",
+   "note": "URLError"
+  },
+  {
    "id": "upsc-cds",
    "kind": "resource",
    "url": "https://joinindianarmy.nic.in",
+   "note": "URLError"
+  },
+  {
+   "id": "upsc-cds",
+   "kind": "application",
+   "url": "https://upsconline.gov.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "upsc-nda",
+   "kind": "resource",
+   "url": "https://upsconline.gov.in",
+   "note": "URLError"
+  },
+  {
+   "id": "upsc-nda",
+   "kind": "application",
+   "url": "https://upsconline.gov.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "upsc-capf-ac",
+   "kind": "resource",
+   "url": "https://upsconline.gov.in",
+   "note": "URLError"
+  },
+  {
+   "id": "upsc-capf-ac",
+   "kind": "application",
+   "url": "https://upsconline.gov.in/",
    "note": "URLError"
   },
   {
@@ -327,6 +381,36 @@
    "note": "URLError"
   },
   {
+   "id": "lic-aao",
+   "kind": "officialWebsite",
+   "url": "https://licindia.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "lic-aao",
+   "kind": "officialExamPage",
+   "url": "https://licindia.in/careers",
+   "note": "URLError"
+  },
+  {
+   "id": "lic-aao",
+   "kind": "pastPapersPage",
+   "url": "https://licindia.in/careers",
+   "note": "URLError"
+  },
+  {
+   "id": "lic-aao",
+   "kind": "answerKeysPage",
+   "url": "https://licindia.in/careers",
+   "note": "URLError"
+  },
+  {
+   "id": "lic-aao",
+   "kind": "expected-source",
+   "url": "https://licindia.in/careers",
+   "note": "URLError"
+  },
+  {
    "id": "agniveer-army",
    "kind": "official",
    "url": "https://joinindianarmy.nic.in",
@@ -573,6 +657,12 @@
    "note": "URLError"
   },
   {
+   "id": "lic-golden-jubilee",
+   "kind": "official",
+   "url": "https://licindia.in/golden-jubilee-foundation",
+   "note": "URLError"
+  },
+  {
    "id": "great-scholarships-india",
    "kind": "resource",
    "url": "https://www.britishcouncil.in/study-uk/scholarships/great-scholarships",
@@ -651,6 +741,12 @@
    "note": "URLError"
   },
   {
+   "id": "swayam",
+   "kind": "resource",
+   "url": "https://swayam.gov.in/nc_details/NPTEL",
+   "note": "http 404"
+  },
+  {
    "id": "afcat",
    "kind": "resource",
    "url": "https://indianairforce.nic.in/",
@@ -673,12 +769,6 @@
    "kind": "resource",
    "url": "https://icaiexam.icai.org/",
    "note": "URLError"
-  },
-  {
-   "id": "pmkvy-4",
-   "kind": "official",
-   "url": "https://www.skillindiadigital.gov.in/",
-   "note": "http 404"
   },
   {
    "id": "nabard-grade-a",
@@ -744,6 +834,24 @@
    "id": "gpat",
    "kind": "resource",
    "url": "https://www.aicte-india.org/",
+   "note": "URLError"
+  },
+  {
+   "id": "upsc-cms",
+   "kind": "application",
+   "url": "https://upsconline.gov.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "upsc-ifos",
+   "kind": "application",
+   "url": "https://upsconline.gov.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "upsc-ies-iss",
+   "kind": "application",
+   "url": "https://upsconline.gov.in/",
    "note": "URLError"
   },
   {
@@ -888,6 +996,12 @@
    "id": "rrb-je",
    "kind": "expected-source",
    "url": "https://rrb.indianrailways.gov.in/getdata?cennum=05/2025&loc=chandigarh&category=Notification",
+   "note": "URLError"
+  },
+  {
+   "id": "sbi-so",
+   "kind": "notification",
+   "url": "https://sbi.bank.in/documents/77530/57941334/FINAL++ADVT++CRPD_SCO_2026-27_13.pdf/64d9efd8-2a64-ad88-d4a1-0ae1a5e2fb4b?t=1786026587436",
    "note": "URLError"
   },
   {
