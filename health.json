@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-30T14:21:10Z",
+ "checkedAt": "2026-12-07T14:07:12Z",
  "urlsChecked": 517,
  "badLinks": [
   {
@@ -46,12 +46,6 @@
   },
   {
    "id": "ap-eapcet",
-   "kind": "official",
-   "url": "https://cets.apsche.ap.gov.in",
-   "note": "URLError"
-  },
-  {
-   "id": "ap-eapcet",
    "kind": "resource",
    "url": "https://apsche.ap.gov.in",
    "note": "URLError"
@@ -63,69 +57,9 @@
    "note": "URLError"
   },
   {
-   "id": "upsc-cse",
-   "kind": "resource",
-   "url": "https://upsconline.gov.in",
-   "note": "URLError"
-  },
-  {
-   "id": "upsc-cse",
-   "kind": "application",
-   "url": "https://upsconline.gov.in/",
-   "note": "URLError"
-  },
-  {
-   "id": "upsc-ese",
-   "kind": "resource",
-   "url": "https://upsconline.gov.in",
-   "note": "URLError"
-  },
-  {
-   "id": "upsc-ese",
-   "kind": "application",
-   "url": "https://upsconline.gov.in/",
-   "note": "URLError"
-  },
-  {
-   "id": "upsc-cds",
-   "kind": "resource",
-   "url": "https://upsconline.gov.in",
-   "note": "URLError"
-  },
-  {
    "id": "upsc-cds",
    "kind": "resource",
    "url": "https://joinindianarmy.nic.in",
-   "note": "URLError"
-  },
-  {
-   "id": "upsc-cds",
-   "kind": "application",
-   "url": "https://upsconline.gov.in/",
-   "note": "URLError"
-  },
-  {
-   "id": "upsc-nda",
-   "kind": "resource",
-   "url": "https://upsconline.gov.in",
-   "note": "URLError"
-  },
-  {
-   "id": "upsc-nda",
-   "kind": "application",
-   "url": "https://upsconline.gov.in/",
-   "note": "URLError"
-  },
-  {
-   "id": "upsc-capf-ac",
-   "kind": "resource",
-   "url": "https://upsconline.gov.in",
-   "note": "URLError"
-  },
-  {
-   "id": "upsc-capf-ac",
-   "kind": "application",
-   "url": "https://upsconline.gov.in/",
    "note": "URLError"
   },
   {
@@ -381,36 +315,6 @@
    "note": "URLError"
   },
   {
-   "id": "lic-aao",
-   "kind": "officialWebsite",
-   "url": "https://licindia.in/",
-   "note": "URLError"
-  },
-  {
-   "id": "lic-aao",
-   "kind": "officialExamPage",
-   "url": "https://licindia.in/careers",
-   "note": "URLError"
-  },
-  {
-   "id": "lic-aao",
-   "kind": "pastPapersPage",
-   "url": "https://licindia.in/careers",
-   "note": "URLError"
-  },
-  {
-   "id": "lic-aao",
-   "kind": "answerKeysPage",
-   "url": "https://licindia.in/careers",
-   "note": "URLError"
-  },
-  {
-   "id": "lic-aao",
-   "kind": "expected-source",
-   "url": "https://licindia.in/careers",
-   "note": "URLError"
-  },
-  {
    "id": "agniveer-army",
    "kind": "official",
    "url": "https://joinindianarmy.nic.in",
@@ -651,15 +555,27 @@
    "note": "http 503"
   },
   {
+   "id": "national-overseas-scholarship",
+   "kind": "resource",
+   "url": "https://overseas.tribal.gov.in",
+   "note": "URLError"
+  },
+  {
    "id": "pm-scholarship-scheme-capf-esm",
    "kind": "resource",
    "url": "https://ksb.gov.in",
    "note": "URLError"
   },
   {
-   "id": "lic-golden-jubilee",
+   "id": "daad-epos",
    "kind": "official",
-   "url": "https://licindia.in/golden-jubilee-foundation",
+   "url": "https://www.daad.de/en/",
+   "note": "URLError"
+  },
+  {
+   "id": "daad-epos",
+   "kind": "resource",
+   "url": "https://www.daad.in",
    "note": "URLError"
   },
   {
@@ -673,36 +589,6 @@
    "kind": "resource",
    "url": "https://stipendiumhungaricum.hu/country/india/",
    "note": "http 404"
-  },
-  {
-   "id": "pm-internship-scheme",
-   "kind": "official",
-   "url": "https://pminternship.mca.gov.in/",
-   "note": "http 404"
-  },
-  {
-   "id": "pm-internship-scheme",
-   "kind": "resource",
-   "url": "https://pminternship.mca.gov.in/",
-   "note": "http 404"
-  },
-  {
-   "id": "national-career-service",
-   "kind": "resource",
-   "url": "https://employmentnews.gov.in",
-   "note": "URLError"
-  },
-  {
-   "id": "employment-news",
-   "kind": "official",
-   "url": "https://employmentnews.gov.in",
-   "note": "URLError"
-  },
-  {
-   "id": "ssc-portal",
-   "kind": "resource",
-   "url": "https://employmentnews.gov.in",
-   "note": "URLError"
   },
   {
    "id": "nta-portal",
@@ -726,18 +612,6 @@
    "id": "nats-portal",
    "kind": "official",
    "url": "https://nats.education.gov.in",
-   "note": "URLError"
-  },
-  {
-   "id": "freejobalert",
-   "kind": "resource",
-   "url": "https://employmentnews.gov.in",
-   "note": "URLError"
-  },
-  {
-   "id": "sarkari-result",
-   "kind": "resource",
-   "url": "https://employmentnews.gov.in",
    "note": "URLError"
   },
   {
@@ -834,24 +708,6 @@
    "id": "gpat",
    "kind": "resource",
    "url": "https://www.aicte-india.org/",
-   "note": "URLError"
-  },
-  {
-   "id": "upsc-cms",
-   "kind": "application",
-   "url": "https://upsconline.gov.in/",
-   "note": "URLError"
-  },
-  {
-   "id": "upsc-ifos",
-   "kind": "application",
-   "url": "https://upsconline.gov.in/",
-   "note": "URLError"
-  },
-  {
-   "id": "upsc-ies-iss",
-   "kind": "application",
-   "url": "https://upsconline.gov.in/",
    "note": "URLError"
   },
   {
@@ -999,12 +855,6 @@
    "note": "URLError"
   },
   {
-   "id": "sbi-so",
-   "kind": "notification",
-   "url": "https://sbi.bank.in/documents/77530/57941334/FINAL++ADVT++CRPD_SCO_2026-27_13.pdf/64d9efd8-2a64-ad88-d4a1-0ae1a5e2fb4b?t=1786026587436",
-   "note": "URLError"
-  },
-  {
    "id": "nabard-grade-b",
    "kind": "official",
    "url": "https://www.nabard.org/",
@@ -1132,17 +982,30 @@
   }
  ],
  "staleWindows": [
+  "jee-main",
+  "cat",
+  "xat",
+  "cmat",
+  "ailet",
+  "nid-dat",
+  "uceed",
+  "viteee",
+  "srmjeee",
   "upsc-ese",
   "ssc-gd-constable",
   "rrb-ntpc",
   "lic-aao",
+  "ctet",
   "csss-central-sector",
+  "nmms",
   "post-matric-sc",
   "post-matric-minorities",
   "aicte-pragati",
   "aicte-saksham",
   "pm-yasasvi",
+  "inspire-she",
   "ishan-uday",
+  "pm-scholarship-scheme-capf-esm",
   "reliance-foundation-scholarships",
   "tata-capital-pankh",
   "hdfc-parivartan-ecss",
@@ -1157,11 +1020,13 @@
   "wipro-elite-nth",
   "capgemini-exceller",
   "tcs-codevita",
+  "google-step-india",
   "mlh-fellowship",
   "teach-for-india",
   "young-india-fellowship",
   "isb-pgp-yl",
   "iit-jam",
+  "ssc-cpo",
   "bpsc-cce",
   "post-matric-st",
   "rrb-je",
@@ -1175,6 +1040,14 @@
   {
    "id": "upsc-ese",
    "problem": "expected.closingDate 2026-10-06 is in the past \u2014 refresh the forecast"
+  },
+  {
+   "id": "upsc-cds",
+   "problem": "expected.notificationDate 2026-12-02 is in the past \u2014 refresh the forecast"
+  },
+  {
+   "id": "upsc-nda",
+   "problem": "expected.notificationDate 2026-12-02 is in the past \u2014 refresh the forecast"
   },
   {
    "id": "ibps-clerk",
