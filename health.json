@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-07T14:07:12Z",
+ "checkedAt": "2026-12-14T20:15:54Z",
  "urlsChecked": 517,
  "badLinks": [
   {
@@ -60,6 +60,204 @@
    "id": "upsc-cds",
    "kind": "resource",
    "url": "https://joinindianarmy.nic.in",
+   "note": "ConnectionResetError"
+  },
+  {
+   "id": "ibps-po",
+   "kind": "official",
+   "url": "https://www.ibps.in",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-po",
+   "kind": "resource",
+   "url": "https://www.ibps.in",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-po",
+   "kind": "officialWebsite",
+   "url": "https://www.ibps.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-po",
+   "kind": "officialExamPage",
+   "url": "https://www.ibps.in/index.php/management-trainees/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-po",
+   "kind": "pastPapersPage",
+   "url": "https://www.ibps.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-po",
+   "kind": "answerKeysPage",
+   "url": "https://www.ibps.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-po",
+   "kind": "notification",
+   "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-po",
+   "kind": "application",
+   "url": "https://www.ibps.in/index.php/management-trainees-xvi/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-po",
+   "kind": "syllabus",
+   "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-po",
+   "kind": "examPattern",
+   "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-po",
+   "kind": "expected-source",
+   "url": "https://www.ibps.in/index.php/crp-updates",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-clerk",
+   "kind": "official",
+   "url": "https://www.ibps.in",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-clerk",
+   "kind": "resource",
+   "url": "https://www.ibps.in",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-clerk",
+   "kind": "officialWebsite",
+   "url": "https://www.ibps.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-clerk",
+   "kind": "officialExamPage",
+   "url": "https://www.ibps.in/index.php/clerical-cadre/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-clerk",
+   "kind": "pastPapersPage",
+   "url": "https://www.ibps.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-clerk",
+   "kind": "answerKeysPage",
+   "url": "https://www.ibps.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-clerk",
+   "kind": "notification",
+   "url": "https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-clerk",
+   "kind": "application",
+   "url": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-clerk",
+   "kind": "syllabus",
+   "url": "https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-clerk",
+   "kind": "examPattern",
+   "url": "https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-clerk",
+   "kind": "expected-source",
+   "url": "https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb",
+   "kind": "official",
+   "url": "https://www.ibps.in",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb",
+   "kind": "resource",
+   "url": "https://www.ibps.in",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb",
+   "kind": "officialWebsite",
+   "url": "https://www.ibps.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb",
+   "kind": "officialExamPage",
+   "url": "https://www.ibps.in/index.php/regional-rural-bank/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb",
+   "kind": "pastPapersPage",
+   "url": "https://www.ibps.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb",
+   "kind": "answerKeysPage",
+   "url": "https://www.ibps.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb",
+   "kind": "notification",
+   "url": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XIV_Final_AD_1.9.25.pdf",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb",
+   "kind": "application",
+   "url": "https://www.ibps.in/index.php/rural-bank-xiv/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb",
+   "kind": "syllabus",
+   "url": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XIV_Final_AD_1.9.25.pdf",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb",
+   "kind": "examPattern",
+   "url": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XIV_Final_AD_1.9.25.pdf",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb",
+   "kind": "expected-source",
+   "url": "https://www.ibps.in/index.php/regional-rural-bank/",
    "note": "URLError"
   },
   {
@@ -318,61 +516,61 @@
    "id": "agniveer-army",
    "kind": "official",
    "url": "https://joinindianarmy.nic.in",
-   "note": "URLError"
+   "note": "ConnectionResetError"
   },
   {
    "id": "agniveer-army",
    "kind": "resource",
    "url": "https://joinindianarmy.nic.in",
-   "note": "URLError"
+   "note": "ConnectionResetError"
   },
   {
    "id": "agniveer-army",
    "kind": "officialWebsite",
    "url": "https://joinindianarmy.nic.in/",
-   "note": "URLError"
+   "note": "ConnectionResetError"
   },
   {
    "id": "agniveer-army",
    "kind": "officialExamPage",
    "url": "https://joinindianarmy.nic.in/",
-   "note": "URLError"
+   "note": "ConnectionResetError"
   },
   {
    "id": "agniveer-army",
    "kind": "pastPapersPage",
    "url": "https://joinindianarmy.nic.in/",
-   "note": "URLError"
+   "note": "ConnectionResetError"
   },
   {
    "id": "agniveer-army",
    "kind": "answerKeysPage",
    "url": "https://joinindianarmy.nic.in/",
-   "note": "URLError"
+   "note": "ConnectionResetError"
   },
   {
    "id": "agniveer-army",
    "kind": "application",
    "url": "https://joinindianarmy.nic.in/",
-   "note": "URLError"
+   "note": "ConnectionResetError"
   },
   {
    "id": "agniveer-army",
    "kind": "syllabus",
    "url": "https://joinindianarmy.nic.in/",
-   "note": "URLError"
+   "note": "ConnectionResetError"
   },
   {
    "id": "agniveer-army",
    "kind": "examPattern",
    "url": "https://joinindianarmy.nic.in/",
-   "note": "URLError"
+   "note": "ConnectionResetError"
   },
   {
    "id": "agniveer-army",
    "kind": "expected-source",
    "url": "https://joinindianarmy.nic.in/",
-   "note": "URLError"
+   "note": "ConnectionResetError"
   },
   {
    "id": "agniveer-airforce",
@@ -555,27 +753,9 @@
    "note": "http 503"
   },
   {
-   "id": "national-overseas-scholarship",
-   "kind": "resource",
-   "url": "https://overseas.tribal.gov.in",
-   "note": "URLError"
-  },
-  {
    "id": "pm-scholarship-scheme-capf-esm",
    "kind": "resource",
    "url": "https://ksb.gov.in",
-   "note": "URLError"
-  },
-  {
-   "id": "daad-epos",
-   "kind": "official",
-   "url": "https://www.daad.de/en/",
-   "note": "URLError"
-  },
-  {
-   "id": "daad-epos",
-   "kind": "resource",
-   "url": "https://www.daad.in",
    "note": "URLError"
   },
   {
@@ -588,6 +768,18 @@
    "id": "stipendium-hungaricum",
    "kind": "resource",
    "url": "https://stipendiumhungaricum.hu/country/india/",
+   "note": "http 404"
+  },
+  {
+   "id": "pm-internship-scheme",
+   "kind": "official",
+   "url": "https://pminternship.mca.gov.in/",
+   "note": "http 404"
+  },
+  {
+   "id": "pm-internship-scheme",
+   "kind": "resource",
+   "url": "https://pminternship.mca.gov.in/",
    "note": "http 404"
   },
   {
@@ -852,6 +1044,126 @@
    "id": "rrb-je",
    "kind": "expected-source",
    "url": "https://rrb.indianrailways.gov.in/getdata?cennum=05/2025&loc=chandigarh&category=Notification",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-so",
+   "kind": "official",
+   "url": "https://www.ibps.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-so",
+   "kind": "officialWebsite",
+   "url": "https://www.ibps.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-so",
+   "kind": "officialExamPage",
+   "url": "https://www.ibps.in/index.php/specialist-officers/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-so",
+   "kind": "pastPapersPage",
+   "url": "https://www.ibps.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-so",
+   "kind": "answerKeysPage",
+   "url": "https://www.ibps.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-so",
+   "kind": "notification",
+   "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-so",
+   "kind": "application",
+   "url": "https://www.ibps.in/index.php/specialist-officers-xvi/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-so",
+   "kind": "syllabus",
+   "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-so",
+   "kind": "examPattern",
+   "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-so",
+   "kind": "expected-source",
+   "url": "https://www.ibps.in/index.php/crp-updates",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb-office-assistant",
+   "kind": "official",
+   "url": "https://www.ibps.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb-office-assistant",
+   "kind": "officialWebsite",
+   "url": "https://www.ibps.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb-office-assistant",
+   "kind": "officialExamPage",
+   "url": "https://www.ibps.in/index.php/regional-rural-bank/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb-office-assistant",
+   "kind": "pastPapersPage",
+   "url": "https://www.ibps.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb-office-assistant",
+   "kind": "answerKeysPage",
+   "url": "https://www.ibps.in/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb-office-assistant",
+   "kind": "notification",
+   "url": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XIV_Final_AD_1.9.25.pdf",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb-office-assistant",
+   "kind": "application",
+   "url": "https://www.ibps.in/index.php/rural-bank-xiv/",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb-office-assistant",
+   "kind": "syllabus",
+   "url": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XIV_Final_AD_1.9.25.pdf",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb-office-assistant",
+   "kind": "examPattern",
+   "url": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XIV_Final_AD_1.9.25.pdf",
+   "note": "URLError"
+  },
+  {
+   "id": "ibps-rrb-office-assistant",
+   "kind": "expected-source",
+   "url": "https://www.ibps.in/index.php/regional-rural-bank/",
    "note": "URLError"
   },
   {
