@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-21T11:11:08Z",
+ "checkedAt": "2026-12-28T12:18:20Z",
  "urlsChecked": 517,
  "badLinks": [
   {
@@ -33,6 +33,18 @@
    "note": "URLError"
   },
   {
+   "id": "uceed",
+   "kind": "official",
+   "url": "https://www.uceed.iitb.ac.in",
+   "note": "http 502"
+  },
+  {
+   "id": "uceed",
+   "kind": "resource",
+   "url": "https://www.ceed.iitb.ac.in",
+   "note": "http 502"
+  },
+  {
    "id": "kcet",
    "kind": "official",
    "url": "https://cetonline.karnataka.gov.in",
@@ -60,7 +72,7 @@
    "id": "upsc-cds",
    "kind": "resource",
    "url": "https://joinindianarmy.nic.in",
-   "note": "ConnectionResetError"
+   "note": "URLError"
   },
   {
    "id": "ssc-cgl",
@@ -411,42 +423,6 @@
    "note": "URLError"
   },
   {
-   "id": "ibps-po",
-   "kind": "official",
-   "url": "https://www.ibps.in",
-   "note": "URLError"
-  },
-  {
-   "id": "ibps-po",
-   "kind": "resource",
-   "url": "https://www.ibps.in",
-   "note": "URLError"
-  },
-  {
-   "id": "ibps-clerk",
-   "kind": "official",
-   "url": "https://www.ibps.in",
-   "note": "URLError"
-  },
-  {
-   "id": "ibps-clerk",
-   "kind": "resource",
-   "url": "https://www.ibps.in",
-   "note": "URLError"
-  },
-  {
-   "id": "ibps-rrb",
-   "kind": "official",
-   "url": "https://www.ibps.in",
-   "note": "URLError"
-  },
-  {
-   "id": "ibps-rrb",
-   "kind": "resource",
-   "url": "https://www.ibps.in",
-   "note": "URLError"
-  },
-  {
    "id": "sbi-po",
    "kind": "notification",
    "url": "https://sbi.bank.in/documents/77530/57941/18062026_1_Detailed_Adv.2026.pdf/1f1a9532-8a2f-6e59-08a0-616d62a497b1?t=1781759726353",
@@ -699,76 +675,64 @@
    "note": "URLError"
   },
   {
-   "id": "lic-aao",
-   "kind": "officialWebsite",
-   "url": "https://licindia.in/",
-   "note": "URLError"
-  },
-  {
-   "id": "lic-aao",
-   "kind": "notification-extra",
-   "url": "https://licindia.in/documents/d/guest/aao-specialist-notification-2025-final",
-   "note": "URLError"
-  },
-  {
    "id": "agniveer-army",
    "kind": "official",
    "url": "https://joinindianarmy.nic.in",
-   "note": "ConnectionResetError"
+   "note": "URLError"
   },
   {
    "id": "agniveer-army",
    "kind": "resource",
    "url": "https://joinindianarmy.nic.in",
-   "note": "ConnectionResetError"
+   "note": "URLError"
   },
   {
    "id": "agniveer-army",
    "kind": "officialWebsite",
    "url": "https://joinindianarmy.nic.in/",
-   "note": "ConnectionResetError"
+   "note": "URLError"
   },
   {
    "id": "agniveer-army",
    "kind": "officialExamPage",
    "url": "https://joinindianarmy.nic.in/",
-   "note": "ConnectionResetError"
+   "note": "URLError"
   },
   {
    "id": "agniveer-army",
    "kind": "pastPapersPage",
    "url": "https://joinindianarmy.nic.in/",
-   "note": "ConnectionResetError"
+   "note": "URLError"
   },
   {
    "id": "agniveer-army",
    "kind": "answerKeysPage",
    "url": "https://joinindianarmy.nic.in/",
-   "note": "ConnectionResetError"
+   "note": "URLError"
   },
   {
    "id": "agniveer-army",
    "kind": "application",
    "url": "https://joinindianarmy.nic.in/",
-   "note": "ConnectionResetError"
+   "note": "URLError"
   },
   {
    "id": "agniveer-army",
    "kind": "syllabus",
    "url": "https://joinindianarmy.nic.in/",
-   "note": "ConnectionResetError"
+   "note": "URLError"
   },
   {
    "id": "agniveer-army",
    "kind": "examPattern",
    "url": "https://joinindianarmy.nic.in/",
-   "note": "ConnectionResetError"
+   "note": "URLError"
   },
   {
    "id": "agniveer-army",
    "kind": "expected-source",
    "url": "https://joinindianarmy.nic.in/",
-   "note": "ConnectionResetError"
+   "note": "URLError"
   },
   {
    "id": "agniveer-airforce",
@@ -1521,30 +1485,6 @@
    "note": "URLError"
   },
   {
-   "id": "india-post-gds",
-   "kind": "officialWebsite",
-   "url": "https://www.indiapost.gov.in/",
-   "note": "URLError"
-  },
-  {
-   "id": "india-post-gds",
-   "kind": "application",
-   "url": "https://www.indiapost.gov.in/vacancies/online-gds",
-   "note": "URLError"
-  },
-  {
-   "id": "india-post-gds",
-   "kind": "syllabus",
-   "url": "https://www.indiapost.gov.in/vacancies/online-gds",
-   "note": "URLError"
-  },
-  {
-   "id": "india-post-gds",
-   "kind": "examPattern",
-   "url": "https://www.indiapost.gov.in/vacancies/online-gds",
-   "note": "URLError"
-  },
-  {
    "id": "drdo-rac-scientist",
    "kind": "official",
    "url": "https://rac.gov.in/",
@@ -1682,8 +1622,16 @@
    "problem": "expected.notificationDate 2026-12-02 is in the past \u2014 refresh the forecast"
   },
   {
+   "id": "upsc-cds",
+   "problem": "expected.closingDate 2026-12-22 is in the past \u2014 refresh the forecast"
+  },
+  {
    "id": "upsc-nda",
    "problem": "expected.notificationDate 2026-12-02 is in the past \u2014 refresh the forecast"
+  },
+  {
+   "id": "upsc-nda",
+   "problem": "expected.closingDate 2026-12-22 is in the past \u2014 refresh the forecast"
   },
   {
    "id": "ibps-clerk",
